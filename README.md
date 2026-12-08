@@ -29,7 +29,6 @@ Ejecutar las pruebas mediante:
 node calculadora.test.js
 
 ## Autores
-Nombre de los integrantes del equipo.
-
+Armando Alexis Rodriguez Jimenz
 ## Metodologia
 Desarrollo dirigido por pruebas (TDD).
